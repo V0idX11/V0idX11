@@ -77,44 +77,9 @@
 
 </div>
 
----
-
-## ◈ GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=V0idXII_&show_icons=true&bg_color=000000&title_color=ffffff&text_color=888888&icon_color=ffffff&border_color=222222&count_private=true&include_all_commits=true&hide_border=false" height="160"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=V0idXII_&layout=compact&bg_color=000000&title_color=ffffff&text_color=888888&border_color=222222&hide_border=false&langs_count=6" height="160"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=V0idXII_&background=000000&border=222222&stroke=444444&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=888888&currStreakLabel=ffffff&sideLabels=666666&dates=444444&hide_border=false" height="155"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=V0idXII_&bg_color=000000&color=888888&line=444444&point=ffffff&area=true&area_color=111111&border_color=222222" width="100%"/>
-
-</div>
-
----
-
-## ◈ Contact
-
-<div align="center">
-
-<a href="https://github.com/V0idXII_"><img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=fff"/></a>
-&nbsp;
-<a href="mailto:youremail@gmail.com"><img src="https://img.shields.io/badge/Email-000?style=for-the-badge&logo=gmail&logoColor=fff"/></a>
-&nbsp;
-<a href="https://linkedin.com/in/yourprofile"><img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=fff"/></a>
-
-<br/><br/>
-
 ```
 "Simplicity is not the absence of clutter — it's the presence of clarity."
 ```
-
-<br/>
 
 <img src="https://komarev.com/ghpvc/?username=V0idXII_&color=000000&style=for-the-badge&label=VISITORS"/>
 
